@@ -1,0 +1,111 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  background: f5f8fc;
+  line-height: 1.6;
+}
+
+header{
+  background: deepskyblue;
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h2 span{
+  color: #63a6e8;}
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+}
+
+nav a:hover {
+    color: #63a6e8;}
+    
+.hero{
+  background: #add8e6;
+  color: white;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.hero h2{
+  margin-bottom: 16px;
+}
+
+.hero p{
+  margin-bottom: 12px;
+}
+
+.products{
+  
+  background: #f8fcff;
+  color: #243465;
+}
+
+.product-list{
+
+  height: 100%;
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 10px;
+  object-fit: contain;
+  display: grid;
+  gap: 20px;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+.laptop{
+
+  width: 100%;
+  height: 100%;
+  box-shadow: 0;
+  padding: 10px;
+}
+
+.laptop img{
+  width: 100%;
+  height: 100%;
+  max-width: 300px;
+  object-fit: contain;
+  display: block;
+  max-height: 250px;
+  margin: 0 auto;
+  padding:15px;
+  
+}
+
+fieldset{
+  
+  background: #f0f8ff;
+}
+
+.Watch{
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+  box-shadow: 0;
+} 
+
+.Watch img{
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  max-width: 300px;
+  max-height: 250px;
+  height: 100%;
+  
+}
+
+
